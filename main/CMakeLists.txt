@@ -1,0 +1,19 @@
+idf_component_register(
+    SRCS
+        "main_vest.c"
+        "i2c_sensor_vest.c"
+        "gps_vest.c"
+        "output_vest.c"
+        "espnow_vest.c"
+    PRIV_REQUIRES
+        nvs_flash
+        esp_event
+        esp_netif
+        esp_wifi
+        log
+        esp_driver_gpio
+        driver
+        esp_system
+    INCLUDE_DIRS
+        "."
+)
